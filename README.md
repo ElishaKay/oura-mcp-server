@@ -25,6 +25,10 @@ Dates should be provided in ISO format (`YYYY-MM-DD`).
 - `get_today_readiness_data()`: Get readiness data for today
 - `get_today_resilience_data()`: Get resilience data for today
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/tomekkorbak-oura-mcp-server).
+
 ## Usage
 
 You'll need an Oura API token to use this server. You can obtain one by:
